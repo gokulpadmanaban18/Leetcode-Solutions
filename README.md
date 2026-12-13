@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2000-reverse-prefix-of-word](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Monotonic Stack
 |  |
@@ -46,9 +48,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Counting
 |  |
 | ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 <!---LeetCode Topics End-->
