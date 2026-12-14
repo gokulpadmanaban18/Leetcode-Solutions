@@ -3,8 +3,7 @@ class Solution {
         int count=0;
         int ans=0;
         for(int i=0;i<s.length();i++){
-            char c=s.charAt(i);
-            if(c=='R'){
+            if(s.charAt(i)=='R'){
                 count++;
             }
            else{
