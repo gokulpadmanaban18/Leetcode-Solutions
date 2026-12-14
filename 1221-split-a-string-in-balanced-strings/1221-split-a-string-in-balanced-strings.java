@@ -3,10 +3,11 @@ class Solution {
         int count=0;
         int ans=0;
         for(int i=0;i<s.length();i++){
-            if(s.charAt(i)=='R'){
+            char c=s.charAt(i);
+            if(c=='R'){
                 count++;
             }
-            if(s.charAt(i)=='L'){
+           else{
                 count--;
             }
             if(count==0){
