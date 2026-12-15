@@ -9,6 +9,9 @@ class Solution {
                 if(count<k){
                     sb.append(s.charAt(i));
                 }
+                else{
+                    break;
+                }
             }
             return sb.toString();
     }
