@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1816-truncate-sentence](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1816-truncate-sentence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 ## Monotonic Stack
 |  |
 | ------- |
