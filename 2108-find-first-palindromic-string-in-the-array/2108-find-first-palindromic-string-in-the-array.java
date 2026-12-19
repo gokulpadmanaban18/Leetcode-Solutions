@@ -4,7 +4,7 @@ class Solution {
             StringBuilder a=new StringBuilder(words[i]);
             a.reverse();
             if(a.toString().equals(words[i])){
-                return a.toString();
+                return words[i];
             }
         }
         return "";
