@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3146-permutation-difference-between-two-strings](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3794-reverse-string-prefix) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2185-counting-words-with-a-given-prefix](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 ## Monotonic Stack
 |  |
@@ -88,4 +90,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## String Matching
+|  |
+| ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 <!---LeetCode Topics End-->
