@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [3536-maximum-product-of-two-digits](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
+| [3895-count-digit-appearances](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3895-count-digit-appearances) |
 ## Sorting
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+| [3895-count-digit-appearances](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3895-count-digit-appearances) |
 ## Monotonic Stack
 |  |
 | ------- |
