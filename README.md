@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/0009-palindrome-number) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
+| [3360-stone-removal-game](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3895-count-digit-appearances](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3895-count-digit-appearances) |
 ## Sorting
@@ -114,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
+## Simulation
+|  |
+| ------- |
+| [3360-stone-removal-game](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 <!---LeetCode Topics End-->
