@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/0009-palindrome-number) |
+| [1492-the-kth-factor-of-n](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1492-the-kth-factor-of-n) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [3360-stone-removal-game](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
@@ -119,4 +120,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
+## Number Theory
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
