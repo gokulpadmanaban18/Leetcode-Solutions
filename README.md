@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [3360-stone-removal-game](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
+| [3894-traffic-signal-color](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3895-count-digit-appearances) |
 ## Sorting
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2109-adding-spaces-to-a-string](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/2109-adding-spaces-to-a-string) |
 | [3360-stone-removal-game](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/gokulpadmanaban18/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
